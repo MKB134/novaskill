@@ -1,0 +1,11 @@
+# Secrets — никогда не коммитить
+.env
+service-account.json
+google-service-account.json
+
+# Зависимости
+node_modules/
+
+# Локальные данные
+data/
+*.log

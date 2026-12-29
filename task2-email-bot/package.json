@@ -1,0 +1,21 @@
+{
+  "name": "novaskill-email-bot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Telegram-бот для задачи №2: сохраняет email-адреса в Google Sheet, лист «Задача 2».",
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "node --test",
+    "check": "node src/check.js"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "googleapis": "^191.0.0",
+    "grammy": "^1.48.1"
+  }
+}
